@@ -1,0 +1,13 @@
+default_pages: 10
+min_delay_seconds: 2
+max_delay_seconds: 6
+
+queries:
+  - query_label: remont-pc
+    city_label: moscow
+    url: "https://www.avito.ru/moskva/predlozheniya_uslug/remont_kompyuterov-ASgBAgICAUSYAuIHzQ2I_Dc"
+    pages: 10
+
+  - query_label: remont-laptop
+    city_label: spb
+    url: "https://www.avito.ru/sankt-peterburg/predlozheniya_uslug/remont_noutbukov-ASgBAgICAUSYAuIHzQ2I_DfQ"
